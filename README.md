@@ -1,59 +1,61 @@
-# Vinay Purilla — Portfolio
+# Purilla Vinay — Developer Portfolio
 
-A minimalist portfolio with doodle accents and scroll-driven storytelling. Built with vanilla HTML, CSS, and GSAP — no build step required.
+A personal portfolio showcasing my background, engineering interests, selected projects, research and ways to connect.
 
-## Design
+## Built with
 
-- **Minimalism** — clean typography, generous whitespace, limited palette
-- **Doodle UI** — hand-drawn badges, sketch borders, Caveat font accents
-- **Scrollytelling** — pinned narrative section that unfolds as you scroll
+- HTML5
+- CSS3
+- JavaScript
+- GSAP for scroll-driven motion
+- Google Fonts
 
-## Quick start
+The site is intentionally lightweight and does not require a frontend build step.
 
-Open `index.html` in your browser:
+## Run locally
+
+Clone the repository:
 
 ```bash
-# Windows
-start index.html
-
-# Or use a local server (recommended)
-python -m http.server 3000
-# Then visit http://localhost:3000
+git clone https://github.com/Vinayp-dev/MyPortifolio.git
+cd MyPortifolio
 ```
+
+Open `index.html` directly in a browser, or start a local server:
+
+```bash
+python -m http.server 3000
+```
+
+Then visit [http://localhost:3000](http://localhost:3000).
+
+## Portfolio sections
+
+- Introduction and professional summary
+- Background and education
+- Technical skills
+- Experience and achievements
+- Selected projects
+- Research
+- Contact links
 
 ## Project structure
 
+```text
+.
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js
+└── assets/
 ```
-vinay-portfolio/
-├── index.html      # Main page
-├── css/styles.css  # Design system + layout
-├── js/main.js      # GSAP scrollytelling animations
-└── README.md
-```
 
-## Sections
+## Deployment
 
-1. Hero — intro with doodle SVG
-2. Story — scrollytelling (who / what / where)
-3. Education — B.Tech AI & Data Science
-4. Skills — languages, tools, cloud
-5. Experience — Oasis Infobyte internship
-6. Projects — 3 featured projects
-7. Achievements & Certifications
-8. Contact — email, phone, GitHub, LinkedIn
+The static site can be hosted using GitHub Pages, Netlify or another static hosting provider.
 
-## Future: Next.js version
+## Maintainer
 
-Node.js wasn't available during initial setup. To migrate to Next.js + Framer Motion:
-
-1. Install [Node.js](https://nodejs.org/)
-2. Run `npx create-next-app@latest . --typescript --tailwind --app`
-3. Port components from this static version
-
-## Deploy
-
-Deploy to [Vercel](https://vercel.com), [Netlify](https://netlify.com), or [GitHub Pages](https://pages.github.com) by uploading this folder or connecting the repo.
-
-## License
-
-Personal portfolio — © Vinay Purilla 2026
+**Purilla Vinay**  
+[GitHub](https://github.com/Vinayp-dev)
